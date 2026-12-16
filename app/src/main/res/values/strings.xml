@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TikLike</string>
+    <string name="tagline">тапай сердечко — собирай лайки</string>
+    <string name="tap_heart">Сердечко</string>
+    <string name="stat">%1$d лайков/с · %2$d за тап</string>
+    <string name="up_tap">👆 Сила тапа · ур. %1$d\nЦена: %2$s</string>
+    <string name="up_auto">⚡ Авто-лайки · ур. %1$d\nЦена: %2$s</string>
+    <string name="up_viral">🚀 Вирусный пост · ур. %1$d\n×2 к тапу и авто · Цена: %2$s</string>
+</resources>
